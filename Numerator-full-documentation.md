@@ -632,5 +632,5 @@ That's it guys.
 
 ## Contact
 
-Feel free to contact me at avielfedida@gmail.com, hope you make the best out this framework.
+Feel free to contact me at `avielfedida@gmail.com`, hope you make the best out this framework.
 
