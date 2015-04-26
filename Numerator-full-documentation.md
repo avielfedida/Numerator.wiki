@@ -626,11 +626,10 @@ For the above example we get `href` attributes like: `href="?lang=en&page=5&toke
 
 That's it guys.
 
-###### Version: `1.0`
-
-###### License: `MIT`
-
 ## Contact
 
 Feel free to contact me at `avielfedida@gmail.com`, hope you make the best out this framework.
 
+###### Version: `1.0`
+
+###### License: `MIT`
