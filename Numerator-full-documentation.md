@@ -24,7 +24,7 @@ The **getHtml** will return:
 </div>
 ```
 
-> Both methods explained widely later on.
+> Both methods explained widely later on
 
 ## Jump into code
 
